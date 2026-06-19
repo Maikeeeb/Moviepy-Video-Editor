@@ -1,0 +1,12 @@
+.idea/
+venv/
+.venv/
+testing things/
+__pycache__/
+.pytest_cache/
+.mypy_cache/
+htmlcov/
+.coverage
+coverage.xml
+*.mp4
+*.mp3
